@@ -4,7 +4,7 @@ import time
 from flask import Flask
 
 # 从环境变量读取目标内存（单位 MB）
-TARGET_MB = int(os.getenv("MEMORY_MB", "1700"))
+TARGET_MB = int(os.getenv("MEMORY_MB", "1880"))
 
 # 启动时立即分配内存
 print(f"正在分配 {TARGET_MB} MB 内存...")
